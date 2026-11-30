@@ -15,6 +15,25 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/poppins-bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css?v=20261130">
+  <style>
+    .gameplay-preview { width: min(100%, 250px); margin: 0 auto; }
+    .gameplay-preview video {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 9 / 16;
+      background: #0b1036;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: 0 20px 48px rgba(0,0,0,.35);
+    }
+    .gameplay-preview figcaption {
+      margin-top: 10px;
+      color: var(--muted);
+      text-align: center;
+      font-size: .9rem;
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -42,14 +61,14 @@
           </div>
           <div class="countdown" data-countdown="color-sort-lab"><span class="cd-label">Erscheint am 13. Dezember 2026</span><div class="cd-units"><span><b data-d>–</b><small>Tage</small></span><span><b data-h>–</b><small>Std</small></span><span><b data-m>–</b><small>Min</small></span><span><b data-s>–</b><small>Sek</small></span></div></div>
         </div>
-        <div class="hero-art">
-          <div class="tubes" aria-hidden="true">
-            <div class="tube"><span class="ball b"></span><span class="ball b"></span><span class="ball r"></span><span class="ball y"></span></div>
-            <div class="tube"><span class="ball r"></span><span class="ball r"></span><span class="ball r"></span></div>
-            <div class="tube"><span class="ball g"></span><span class="ball v"></span><span class="ball g"></span><span class="ball y float"></span></div>
-            <div class="tube"><span class="ball v"></span><span class="ball v"></span></div>
-          </div>
-        </div>
+        <figure class="gameplay-preview">
+          <video controls playsinline preload="none" width="576" height="1024"
+                 poster="gameplay-poster.jpg" aria-label="Gameplay aus Level 119">
+            <source src="gameplay.mp4" type="video/mp4">
+            <a href="gameplay.mp4">Gameplay-Video öffnen</a>
+          </video>
+          <figcaption>Gameplay aus Level 119 · 22 Sekunden</figcaption>
+        </figure>
       </div>
     </section>
 
