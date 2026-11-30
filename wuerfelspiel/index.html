@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>10000 – Das Würfelspiel (bald) | Knobelwerk</title>
-  <meta name="description" content="10000 – Das Würfelspiel von Knobelwerk: das Würfelspiel 10000 gegen den Computer oder mit Freunden am selben Handy. Bald für Android.">
+  <title>10000 – Das Würfelspiel | Knobelwerk</title>
+  <meta name="description" content="10000 – Das Würfelspiel von Knobelwerk: das Würfelspiel 10000 gegen drei Computergegner oder mit Freunden am selben Handy. Ab 23. Dezember 2026 bei Google Play.">
   <meta name="theme-color" content="#0b1036">
-  <meta property="og:title" content="10000 – Das Würfelspiel (bald) | Knobelwerk">
-  <meta property="og:description" content="10000 – Das Würfelspiel von Knobelwerk: das Würfelspiel 10000 gegen den Computer oder mit Freunden am selben Handy. Bald für Android.">
+  <meta property="og:title" content="10000 – Das Würfelspiel | Knobelwerk">
+  <meta property="og:description" content="10000 – Das Würfelspiel von Knobelwerk: das Würfelspiel 10000 gegen drei Computergegner oder mit Freunden am selben Handy. Ab 23. Dezember 2026 bei Google Play.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Knobelwerk">
   <meta property="og:image" content="https://www.knobelwerk.ch/img/og-knobelwerk.png">
   <link rel="icon" href="/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/poppins-bold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/style.css?v=20261130">
 </head>
 <body>
   <header class="site-header">
@@ -33,16 +33,17 @@
         <div>
           <nav class="crumbs" aria-label="Brotkrümel"><a href="/">Knobelwerk</a> › <a href="/#spiele">Spiele &amp; Apps</a> › 10000 – Das Würfelspiel</nav>
           <img src="/img/wf_icon.png" alt="App-Symbol von 10000 – Das Würfelspiel" width="96" height="96" style="border-radius:24px;margin-bottom:22px;box-shadow:0 12px 30px rgba(0,0,0,.4)">
-          <span class="eyebrow">Coming soon · Würfelspiel für Android</span>
+          <span class="eyebrow">Ein Knobelwerk-Spiel · Würfelspiel für Android</span>
           <h1>10000 – Das Würfelspiel</h1>
-          <p class="lead">Würfeln, ablegen, weiterzocken oder schreiben? Mit dieser App spielst du das Würfelspiel 10000 selbst – gegen drei Computergegner mit ganz eigenem Charakter oder mit Freunden am selben Handy.</p>
+          <p class="lead">Würfeln, ablegen, weiterwürfeln oder schreiben? Bei 10000 entscheidest du nach jedem Wurf, wie viel du riskierst. Wer zuerst 10'000 Punkte hat, gewinnt – aber Achtung: Ein Nuller und alle Punkte des Zugs sind weg!</p>
           <div class="btn-row">
-            <a class="btn btn-primary" aria-disabled="true">Coming soon</a>
+            <a class="btn btn-primary" data-store-button="wuerfelspiel" aria-disabled="true">Ab 23. Dezember bei Google Play</a>
             <a class="btn btn-ghost" href="/#spiele">Alle Knobelwerk-Apps</a>
           </div>
+          <div class="countdown" data-countdown="wuerfelspiel"><span class="cd-label">Erscheint am 23. Dezember 2026</span><div class="cd-units"><span><b data-d>–</b><small>Tage</small></span><span><b data-h>–</b><small>Std</small></span><span><b data-m>–</b><small>Min</small></span><span><b data-s>–</b><small>Sek</small></span></div></div>
         </div>
         <div class="hero-art">
-          <img class="phone-shot" src="/img/wf_computer.webp" alt="Vorschau: Der Computergegner Professor Pasch ist am Zug" width="540" height="960">
+          <img class="phone-shot" src="/img/wf_start.webp" alt="Screenshot: Startbildschirm von 10000 – Das Würfelspiel" width="540" height="960">
         </div>
       </div>
     </section>
@@ -50,15 +51,17 @@
     <section class="alt">
       <div class="wrap">
         <div class="section-head">
-          <span class="eyebrow">Ein Blick in die Werkstatt</span>
-          <h2>So sieht es bisher aus</h2>
-          <p class="muted">Das Spiel ist noch in Entwicklung. Die Bilder zeigen den aktuellen Stand – Grafik und Details können sich bis zur Veröffentlichung noch ändern.</p>
+          <span class="eyebrow">Einblicke</span>
+          <h2>So sieht das Spiel aus</h2>
         </div>
         <div class="shots">
-          <figure><img src="/img/wf_neues_spiel.webp" alt="Vorschau: Mitspieler und Gegner wählen" width="540" height="960" loading="lazy"><figcaption>Mitspieler und Gegner wählen</figcaption></figure>
-          <figure><img src="/img/wf_spieltisch.webp" alt="Vorschau: Würfel antippen und ablegen" width="540" height="960" loading="lazy"><figcaption>Würfel antippen und ablegen</figcaption></figure>
-          <figure><img src="/img/wf_computer.webp" alt="Vorschau: Der Computer würfelt" width="540" height="960" loading="lazy"><figcaption>Der Computer würfelt</figcaption></figure>
-          <figure><img src="/img/wf_alle_raus.webp" alt="Vorschau: Alle raus – mit 6 Würfeln weiter" width="540" height="960" loading="lazy"><figcaption>Alle raus – mit 6 Würfeln weiter</figcaption></figure>
+          <figure><img src="/img/wf_anfaenger.webp" alt="Screenshot: Anfängermodus markiert die Würfel, die zählen" width="540" height="960" loading="lazy"><figcaption>Anfängermodus: Würfel, die zählen, leuchten</figcaption></figure>
+          <figure><img src="/img/wf_tutorial.webp" alt="Screenshot: Professor Pasch erklärt die Regeln im Tutorial" width="540" height="960" loading="lazy"><figcaption>Professor Pasch erklärt die Regeln</figcaption></figure>
+          <figure><img src="/img/wf_auswahl.webp" alt="Screenshot: Würfel antippen und ablegen" width="540" height="960" loading="lazy"><figcaption>Würfel antippen, ablegen, weiterwürfeln</figcaption></figure>
+          <figure><img src="/img/wf_endrunde.webp" alt="Screenshot: Endrunde mit Freunden und Computergegnern" width="540" height="960" loading="lazy"><figcaption>Endrunde mit bis zu 8 Spielern</figcaption></figure>
+          <figure><img src="/img/wf_ergebnis.webp" alt="Screenshot: Ergebnis nach der Partie mit Münzen" width="540" height="960" loading="lazy"><figcaption>Gewonnen – und Münzen kassiert</figcaption></figure>
+          <figure><img src="/img/wf_shop.webp" alt="Screenshot: Shop mit Würfel-Designs" width="540" height="960" loading="lazy"><figcaption>10 Würfel-Designs und 7 Spieltische</figcaption></figure>
+          <figure><img src="/img/wf_regeln.webp" alt="Screenshot: Übersicht aller Wertungen" width="540" height="960" loading="lazy"><figcaption>Alle Wertungen auf einen Blick</figcaption></figure>
         </div>
       </div>
     </section>
@@ -67,17 +70,17 @@
       <div class="wrap">
         <div class="section-head">
           <span class="eyebrow">Was dich erwartet</span>
-          <h2>Darauf kannst du dich freuen</h2>
+          <h2>Das Würfelspiel, wie es am Tisch gespielt wird</h2>
         </div>
         <div class="grid-3">
           <div class="card"><div class="dot" style="background:var(--gold)"></div><h3>Drei Computergegner</h3><p>Lotti Glück (leicht), Bruno Bedacht (mittel) und Professor Pasch (schwer) – für jeden Computerspieler einzeln wählbar.</p></div>
-          <div class="card"><div class="dot" style="background:var(--blue)"></div><h3>Mit Freunden</h3><p>2 bis 8 Spieler am selben Handy, ganz einfach weitergeben. Menschen und Computer lassen sich mischen.</p></div>
-          <div class="card"><div class="dot" style="background:var(--pink)"></div><h3>Deine Hausregeln</h3><p>Welche Zahl einzeln 50 zählt, Einstieg und Zielpunktzahl lassen sich einstellen – so wie ihr es zu Hause spielt.</p></div>
-          <div class="card"><div class="dot" style="background:var(--violet)"></div><h3>Alle Wertungen</h3><p>Einzelne Einer und Fünfer, Drillinge mit Anbau, Strasse und drei Paare – die App rechnet alles richtig zusammen.</p></div>
-          <div class="card"><div class="dot" style="background:var(--orange)"></div><h3>Spannende Endrunde</h3><p>Wer zuerst das Ziel erreicht, legt vor – alle anderen haben noch einen Zug. Wie beim Punktezettel.</p></div>
-          <div class="card"><div class="dot" style="background:var(--green)"></div><h3>Fair und offline</h3><p>Ohne Zeitdruck und offline spielbar. Werbung nur fair, wie bei allen Knobelwerk-Spielen.</p></div>
+          <div class="card"><div class="dot" style="background:var(--blue)"></div><h3>Mit Freunden</h3><p>2 bis 8 Spieler am selben Handy, Menschen und Computer beliebig gemischt. Einfach weitergeben.</p></div>
+          <div class="card"><div class="dot" style="background:var(--pink)"></div><h3>Interaktives Tutorial</h3><p>Professor Pasch bringt dir die Regeln Schritt für Schritt in einem Übungszug bei. Der Anfängermodus markiert, welche Würfel zählen.</p></div>
+          <div class="card"><div class="dot" style="background:var(--violet)"></div><h3>Deine Hausregeln</h3><p>50er-Zahl 5 oder 6, Einstieg ab 1000, 500 oder 0, Ziel 10'000 oder 5000 – so wie ihr es zu Hause spielt.</p></div>
+          <div class="card"><div class="dot" style="background:var(--orange)"></div><h3>Münzen und Shop</h3><p>Jede Partie bringt Münzen. Damit schaltest du 10 Würfel-Designs und 7 Spieltische frei. Dazu 5 Würfelklänge, gratis.</p></div>
+          <div class="card"><div class="dot" style="background:var(--green)"></div><h3>Fair und offline</h3><p>Offline spielbar, ohne Zeitdruck. Werbung nie während eines Zugs – und mit einem einmaligen Kauf für immer ohne Banner und Vollbildwerbung.</p></div>
         </div>
-        <p class="muted" style="margin-top:28px">Neugierig oder eine Idee dazu? Schreib uns an <a href="mailto:support@knobelwerk.ch">support@knobelwerk.ch</a>.</p>
+        <p class="muted" style="margin-top:28px">Auf Deutsch, Englisch, Französisch, Italienisch und Spanisch. Fragen zum Spiel? <a href="/support.html#wuerfelspiel">Zum Support</a> · <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a> · <a href="/wuerfelspiel/datenschutz.html">Datenschutzerklärung</a> · <a href="/wuerfelspiel/privacy.html">Privacy Policy (English)</a></p>
       </div>
     </section>
   </main>
@@ -89,11 +92,10 @@
         <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
         <a href="/impressum.html">Impressum</a>
         <a href="/datenschutz.html">Datenschutz</a>
-        <a href="/color-sort-lab/datenschutz.html">Datenschutz Color Sort Lab</a>
-        <a href="/zehntausend/datenschutz.html">Datenschutz 10000</a>
       </nav>
     </div>
   </footer>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4642e7c9e9e7427aa31e2b17c8c2f21d"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/countdown.js?v=20261130" defer></script>
 </body>
 </html>
