@@ -1,17 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.knobelwerk.ch/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/en/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/fr/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/it/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/es/</loc></url>
   <url><loc>https://www.knobelwerk.ch/color-sort-lab/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/en/color-sort-lab/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/fr/color-sort-lab/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/it/color-sort-lab/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/es/color-sort-lab/</loc></url>
   <url><loc>https://www.knobelwerk.ch/zehntausend/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/en/zehntausend/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/fr/zehntausend/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/it/zehntausend/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/es/zehntausend/</loc></url>
   <url><loc>https://www.knobelwerk.ch/wuerfelspiel/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/en/wuerfelspiel/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/fr/wuerfelspiel/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/it/wuerfelspiel/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/es/wuerfelspiel/</loc></url>
   <url><loc>https://www.knobelwerk.ch/uhrwerk/</loc></url>
-  <url><loc>https://www.knobelwerk.ch/zehntausend/datenschutz.html</loc></url>
+  <url><loc>https://www.knobelwerk.ch/en/uhrwerk/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/fr/uhrwerk/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/it/uhrwerk/</loc></url>
+  <url><loc>https://www.knobelwerk.ch/es/uhrwerk/</loc></url>
   <url><loc>https://www.knobelwerk.ch/support.html</loc></url>
-  <url><loc>https://www.knobelwerk.ch/nutzungsbedingungen.html</loc></url>
-  <url><loc>https://www.knobelwerk.ch/impressum.html</loc></url>
-  <url><loc>https://www.knobelwerk.ch/datenschutz.html</loc></url>
+  <url><loc>https://www.knobelwerk.ch/en/support.html</loc></url>
+  <url><loc>https://www.knobelwerk.ch/fr/support.html</loc></url>
+  <url><loc>https://www.knobelwerk.ch/it/support.html</loc></url>
+  <url><loc>https://www.knobelwerk.ch/es/support.html</loc></url>
   <url><loc>https://www.knobelwerk.ch/color-sort-lab/datenschutz.html</loc></url>
   <url><loc>https://www.knobelwerk.ch/color-sort-lab/privacy.html</loc></url>
+  <url><loc>https://www.knobelwerk.ch/datenschutz.html</loc></url>
+  <url><loc>https://www.knobelwerk.ch/impressum.html</loc></url>
+  <url><loc>https://www.knobelwerk.ch/nutzungsbedingungen.html</loc></url>
   <url><loc>https://www.knobelwerk.ch/wuerfelspiel/datenschutz.html</loc></url>
   <url><loc>https://www.knobelwerk.ch/wuerfelspiel/privacy.html</loc></url>
+  <url><loc>https://www.knobelwerk.ch/zehntausend/datenschutz.html</loc></url>
 </urlset>

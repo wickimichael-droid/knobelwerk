@@ -9,6 +9,18 @@
     "wuerfelspiel":   { name: "10000 – Das Würfelspiel", release: "2026-12-23T00:00:00+01:00", store: "https://play.google.com/store/apps/details?id=ch.knobelwerk.zehntausend" }
   };
 
+  // Texte je nach Sprache der Seite (<html lang="…">)
+  var TXT = {
+    de: ["Jetzt bei Google Play →", "Jetzt erhältlich", "Bei Google Play laden →"],
+    en: ["Now on Google Play →", "Available now", "Get it on Google Play →"],
+    fr: ["Disponible sur Google Play →", "Disponible maintenant", "Télécharger sur Google Play →"],
+    it: ["Ora su Google Play →", "Disponibile ora", "Scarica da Google Play →"],
+    es: ["Ya en Google Play →", "Ya disponible", "Descargar en Google Play →"]
+  };
+  var lang = (document.documentElement.lang || "de").slice(0, 2);
+  var T = TXT[lang] || TXT.de;
+  function storeUrl(app) { return lang === "de" ? app.store : app.store + "&hl=" + lang; }
+
   function pad(n) { return (n < 10 ? "0" : "") + n; }
 
   function render() {
@@ -21,8 +33,8 @@
         if (!el.classList.contains("is-live")) {
           el.classList.add("is-live");
           el.innerHTML = el.classList.contains("sm")
-            ? '<a class="cd-live" href="' + app.store + '">Jetzt bei Google Play →</a>'
-            : '<span class="cd-live">Jetzt erhältlich</span>';
+            ? '<a class="cd-live" href="' + storeUrl(app) + '">' + T[0] + '</a>'
+            : '<span class="cd-live">' + T[1] + '</span>';
         }
         return;
       }
@@ -34,11 +46,20 @@
     document.querySelectorAll("[data-store-button]").forEach(function (btn) {
       var app = APPS[btn.getAttribute("data-store-button")];
       if (!app || new Date(app.release).getTime() > now || btn.hasAttribute("href")) return;
-      btn.setAttribute("href", app.store);
+      btn.setAttribute("href", storeUrl(app));
       btn.removeAttribute("aria-disabled");
-      btn.textContent = "Bei Google Play laden →";
+      btn.textContent = T[2];
     });
   }
   render();
   setInterval(render, 1000);
 })();
+
+/* Sprachauswahl: schliesst bei Klick daneben oder mit Escape */
+document.addEventListener("click", function (e) {
+  document.querySelectorAll("details.lang[open]").forEach(function (d) { if (!d.contains(e.target)) d.removeAttribute("open"); });
+});
+document.addEventListener("keydown", function (e) {
+  if (e.key !== "Escape") return;
+  document.querySelectorAll("details.lang[open]").forEach(function (d) { d.removeAttribute("open"); d.querySelector("summary").focus(); });
+});
