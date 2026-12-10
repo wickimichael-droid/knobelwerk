@@ -22,3 +22,6 @@
   .site-header .kw-head-wrap .nav a { padding-inline: 6px; font-size: 13px; }
   .site-header .kw-head-wrap .lang summary { padding-inline: 6px; }
 }
+
+/* Keep visible text labels with the matching platform marks in the studio panel. */
+.kw-profile a svg { flex: 0 0 16px; width: 16px; height: 16px; fill: currentColor; }
