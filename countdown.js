@@ -4,7 +4,7 @@
    und die Knöpfe "Ab … bei Google Play" werden zu Links in den Play Store. */
 (function () {
   var APPS = {
-    "color-sort-lab": { name: "Color Sort Lab",          release: "2026-12-13T00:00:00+01:00", store: "https://play.google.com/store/apps/details?id=ch.colorsortlab.game" },
+    "color-sort-lab": { name: "Color Sort Lab",          released: true, store: "https://play.google.com/store/apps/details?id=ch.colorsortlab.game" },
     "zehntausend":    { name: "10000 – Punktezettel",    release: "2026-12-20T00:00:00+01:00", store: "https://play.google.com/store/apps/details?id=ch.zehntausend.punktetafel" },
     "wuerfelspiel":   { name: "10000 – Das Würfelspiel", release: "2026-12-23T00:00:00+01:00", store: "https://play.google.com/store/apps/details?id=ch.knobelwerk.zehntausend" }
   };
@@ -28,7 +28,7 @@
     document.querySelectorAll("[data-countdown]").forEach(function (el) {
       var app = APPS[el.getAttribute("data-countdown")];
       if (!app) return;
-      var left = new Date(app.release).getTime() - now;
+      var left = app.released ? 0 : new Date(app.release).getTime() - now;
       if (left <= 0) {
         if (!el.classList.contains("is-live")) {
           el.classList.add("is-live");
@@ -45,7 +45,7 @@
     });
     document.querySelectorAll("[data-store-button]").forEach(function (btn) {
       var app = APPS[btn.getAttribute("data-store-button")];
-      if (!app || new Date(app.release).getTime() > now || btn.hasAttribute("href")) return;
+      if (!app || (!app.released && new Date(app.release).getTime() > now) || btn.hasAttribute("href")) return;
       btn.setAttribute("href", storeUrl(app));
       btn.removeAttribute("aria-disabled");
       btn.textContent = T[2];
