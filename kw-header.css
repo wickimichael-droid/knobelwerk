@@ -1,0 +1,24 @@
+/* Social profiles and the current game in the site header */
+.site-header .kw-head-badge { display: inline-flex; align-items: center; flex: 0 0 auto; padding-right: 10px; border-right: 1px solid var(--line); }
+.site-header .kw-head-badge img { display: block; width: 30px; height: 30px; border-radius: 8px; }
+.site-header .kw-head-social { display: flex; flex: 0 0 auto; align-items: center; gap: 2px; justify-self: end; }
+.kw-head-social a { display: inline-grid; width: 44px; height: 44px; place-items: center; color: var(--text); border-radius: 50%; }
+.kw-head-social svg { width: 20px; height: 20px; fill: currentColor; }
+.kw-head-social a:hover, .kw-head-social a:focus-visible { background: rgba(139,92,246,.24); }
+.kw-head-social a:focus-visible, .kw-head-badge:focus-visible { outline: 2px solid var(--text); outline-offset: -2px; }
+@media (min-width: 1120px) {
+  .site-header .kw-head-wrap { display: grid; grid-template-columns: auto 1fr auto; }
+  .site-header .kw-head-wrap .head-right { justify-self: end; }
+}
+@media (max-width: 1119px) {
+  .site-header .kw-head-wrap { display: grid; grid-template-columns: minmax(40px,1fr) auto; gap: 0 8px; min-height: 99px; height: auto; padding-top: 5px; padding-bottom: 4px; }
+  .site-header .kw-head-social { grid-column: 1 / -1; }
+  .site-header .kw-head-wrap .head-right { justify-self: end; }
+  [id] { scroll-margin-top: 115px; }
+}
+@media (max-width: 650px) {
+  .site-header .kw-head-wrap { padding-inline: 12px; }
+  .site-header .kw-head-wrap .brand-word { display: none; }
+  .site-header .kw-head-wrap .nav a { padding-inline: 6px; font-size: 13px; }
+  .site-header .kw-head-wrap .lang summary { padding-inline: 6px; }
+}
