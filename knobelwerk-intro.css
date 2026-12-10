@@ -1,0 +1,18 @@
+/* Knobelwerk studio intro and social links */
+.kw-connect { scroll-margin-top: 5rem; }
+.kw-connect-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); gap: clamp(1.5rem, 5vw, 4rem); align-items: center; }
+.kw-connect-copy > p, .kw-profile p { color: var(--muted); }
+.kw-profile { margin-top: 1.75rem; }
+.kw-profile h3, .kw-profile p { margin: 0 0 .5rem; }
+.kw-profile ul { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: .85rem 0 0; }
+.kw-profile a { display: inline-flex; align-items: center; gap: .55rem; min-height: 44px; padding: 0 .85rem; border-radius: 999px; border: 1px solid var(--line); color: var(--text); text-decoration: none; background: rgba(255,255,255,.04); font-size: .875rem; }
+.kw-profile a:hover { background: rgba(139,92,246,.2); }
+.kw-profile a:focus-visible, .kw-video a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.kw-video { margin: 0; min-width: 0; }
+.kw-video-frame { aspect-ratio: 16 / 9; display: grid; place-content: center; justify-items: center; gap: clamp(.4rem, 2vw, 1.2rem); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; background: radial-gradient(ellipse at 50% 30%, #32205c 0%, #111630 72%); }
+.kw-video-frame img { display: block; width: clamp(48px, 13vw, 120px); height: auto; }
+.kw-video-frame iframe { width: 100%; height: 100%; border: 0; }
+.kw-video-frame.is-playing { display: block; }
+.kw-video figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; color: var(--muted); font-size: .82rem; margin-top: .75rem; }
+.kw-video figcaption a { color: var(--text); }
+@media (max-width: 760px) { .kw-connect-grid { grid-template-columns: 1fr; } }
