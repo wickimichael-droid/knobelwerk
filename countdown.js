@@ -5,7 +5,8 @@
 (function () {
   var APPS = {
     "color-sort-lab": { name: "Color Sort Lab",          released: true, store: "https://play.google.com/store/apps/details?id=ch.colorsortlab.game" },
-    "zehntausend":    { name: "10000 – Punktezettel",    release: "2026-12-20T00:00:00+01:00", store: "https://play.google.com/store/apps/details?id=ch.zehntausend.punktetafel" },
+    "zehntausend":    { name: "10000 – Punktezettel",    released: true, store: "https://play.google.com/store/apps/details?id=ch.zehntausend.punktetafel" },
+    "blattwerk": { name: "Blattwerk", release: "2027-01-03T00:00:00+01:00", pending: true },
     "wuerfelspiel":   { name: "10000 – Das Würfelspiel", release: "2026-12-23T00:00:00+01:00", store: "https://play.google.com/store/apps/details?id=ch.knobelwerk.zehntausend" }
   };
 
@@ -19,6 +20,7 @@
   };
   var lang = (document.documentElement.lang || "de").slice(0, 2);
   var T = TXT[lang] || TXT.de;
+  var PENDING = {"de":"Demnächst","en":"Coming soon","fr":"Bientôt disponible","it":"Prossimamente","es":"Próximamente"};
   function storeUrl(app) { return lang === "de" ? app.store : app.store + "&hl=" + lang; }
 
   function pad(n) { return (n < 10 ? "0" : "") + n; }
@@ -29,6 +31,13 @@
       var app = APPS[el.getAttribute("data-countdown")];
       if (!app) return;
       var left = app.released ? 0 : new Date(app.release).getTime() - now;
+      if (left <= 0 && app.pending) {
+        if (!el.classList.contains("is-pending")) {
+          el.classList.add("is-pending");
+          el.innerHTML = '<span class="cd-label">' + (PENDING[lang] || PENDING.de) + '</span>';
+        }
+        return;
+      }
       if (left <= 0) {
         if (!el.classList.contains("is-live")) {
           el.classList.add("is-live");
@@ -45,7 +54,7 @@
     });
     document.querySelectorAll("[data-store-button]").forEach(function (btn) {
       var app = APPS[btn.getAttribute("data-store-button")];
-      if (!app || (!app.released && new Date(app.release).getTime() > now) || btn.hasAttribute("href")) return;
+      if (!app || !app.store || (!app.released && new Date(app.release).getTime() > now) || btn.hasAttribute("href")) return;
       btn.setAttribute("href", storeUrl(app));
       btn.removeAttribute("aria-disabled");
       btn.textContent = T[2];
